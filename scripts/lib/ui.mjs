@@ -3,14 +3,14 @@ import { pixelText, measure } from './font.mjs';
 // Bangkok-at-dusk palette shared by every card.
 export const C = {
   ink: '#2b1d2e',
-  paper: '#fff8f0',
-  cream: '#fff1e2',
-  orange: '#ff5c38',
-  orangeSoft: '#ffd9cc',
-  peach: '#ffb38a',
+  paper: '#fbf8fe',
+  cream: '#f7f2fc',
+  orange: '#8e6bc8',      // was #ff5c38 — Kuromaru's orchid (no orange rule)
+  orangeSoft: '#e4d9f5',  // was #ffd9cc — soft lavender shadow
+  peach: '#c9b6e4',       // was #ffb38a — lilac
   yellow: '#ffcc4d',
   muted: '#8a6f7d',
-  dash: '#ecd3c4',
+  dash: '#e0d5ee',        // was #ecd3c4 — lavender dash
   plum: '#5b3a8c',
   lilac: '#c9b6e4',
   teal: '#2ec4b6',

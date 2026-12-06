@@ -37,7 +37,7 @@ export const profile = {
     more: '+ more in the shipyard',
     href: 'https://github.com/AkiKuromaru?tab=repositories',
     items: [
-      { screen: 'AMT', year: '2026', badge: 'LIVE', name: 'Ample Sales Bot', desc: ['line sales q&a bot,', 'rights wall + audit'], where: 'line-amt-chat', chips: ['Python', 'LINE', 'LIFF'] },
+      { screen: 'AMT', year: '2026', badge: 'LIVE', name: 'Ample Sales Bot', desc: ['line sales q&a bot,', 'rights wall + audit'], where: 'Line_AI_Chat', chips: ['Python', 'LINE', 'LIFF'] },
       { screen: 'BORR', year: '2026', badge: 'SHIPPED', name: 'Borrow-SA', desc: ['equipment borrow+return,', 'HR-synced fail-closed'], where: 'Borrow_EQ_APF', chips: ['Angular', 'Express', 'PG'] },
       { screen: 'STCK', year: '2026', badge: 'SHIPPED', name: 'Stock-EQ', desc: ['equipment registry,', 'audit log + watchdog'], where: 'Stock-EQ', chips: ['Node', 'PostgreSQL', 'S3'] },
       { screen: 'KHUI', year: '2026', badge: 'FRESH', name: 'Khui AI Replica', desc: ['thai character chat,', 'purple pastel rebrand'], where: 'Khui-Chat', chips: ['Next.js', 'Prisma', 'Qwen'] },
@@ -58,7 +58,7 @@ export const profile = {
   ],
 
   footer: {
-    title: 'thanks for riding by ~',
+    title: 'thanks for stopping by ~',
     quote: '"I\'ll take you home. I promise."',
   },
 };

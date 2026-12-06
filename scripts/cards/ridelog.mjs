@@ -1,10 +1,10 @@
 import { C, svgDoc, frame, tab, mono } from '../lib/ui.mjs';
 import { pixelText } from '../lib/font.mjs';
-import { sprite, COW } from '../lib/sprite.mjs';
+import { sprite, MINI } from '../lib/sprite.mjs';
 
 const W = 840;
 const H = 276;
-const LEVELS = ['#f3e3d9', '#ffc9b5', '#ff9f7d', '#ff6f4a', '#c9361f'];
+const LEVELS = ['#f0e8fa', '#e0d2f2', '#c9b0e8', '#a98bd6', '#8e6bc8'];
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 function statBox(x, y, w, label, value) {
@@ -46,12 +46,10 @@ export function rideLog({ profile, days, stats, today }) {
   const grid = cols.map((c, i) => `<g class="pop" style="animation-delay:${(i * 0.025).toFixed(3)}s">${c.join('')}</g>`).join('');
 
   const trackY = 80;
-  const sleepers = Array.from({ length: 49 }, (_, i) => `<rect x="${30 + i * 16}" y="${trackY - 2}" width="4" height="9" fill="#cdb4a6"/>`).join('');
+  const sleepers = Array.from({ length: 49 }, (_, i) => `<rect x="${30 + i * 16}" y="${trackY - 2}" width="4" height="9" fill="#c9bed6"/>`).join('');
   const posts = [160, 320, 470].map((x) => `<rect x="${x}" y="${trackY - 22}" width="3" height="20" fill="${C.ink}"/><rect x="${x - 8}" y="${trackY - 30}" width="19" height="10" rx="2" fill="${C.teal}" stroke="${C.ink}" stroke-width="1.5"/>`).join('');
   const train = `<g class="ride"><g class="bob" style="animation-duration:.5s">
-    ${sprite(COW, { x: 6, y: trackY - 30, scale: 1, classes: { E: 'blink' } })}
-    <rect x="0" y="${trackY - 17}" width="32" height="14" rx="3" fill="#f7f1ea" stroke="${C.ink}" stroke-width="2"/>
-    <rect x="1" y="${trackY - 9}" width="30" height="3" fill="${C.orange}"/>
+    ${sprite(MINI, { x: 9, y: trackY - 8, scale: 1, palette: { V: '#cbb9ec', v: '#a68fd0', b: '#b9a3dd', S: '#ffe2d1', E: '#c86aa8' }, classes: { E: 'blink' } })}
   </g></g>`;
 
   const days3 = [[1, 'mon'], [3, 'wed'], [5, 'fri']].map(([r, l]) => mono(52, y0 + r * step + 9, l, { size: 9, fill: C.muted })).join('');
@@ -74,10 +72,10 @@ ${mono(legendX + 5 * 14 + 2, 219, 'more', { size: 9, fill: C.muted })}
   .pop{animation:pop .4s steps(2) both}
   @keyframes pop{from{opacity:0}}`;
 
-  const body = `${frame(4, 22, 824, 246)}${tab(24, 4, 'RIDE LOG')}
+  const body = `${frame(4, 22, 824, 246)}${tab(24, 4, 'BLOOM LOG')}
 ${mono(806, 46, `@${profile.user} · contributions, last 12 months`, { size: 10, fill: C.muted, anchor: 'end' })}
 <rect x="28" y="${trackY + 4}" width="782" height="3" fill="${C.ink}"/>${sleepers}${posts}${train}
 ${monthLabels.join('')}${days3}${grid}${legend}${boxes}`;
 
-  return svgDoc({ w: W, h: H, title: `Ride log — ${stats.total} contributions in the last year, longest streak ${stats.longest} days, current streak ${stats.current} days`, body, css });
+  return svgDoc({ w: W, h: H, title: `Bloom log — ${stats.total} contributions in the last year, longest streak ${stats.longest} days, current streak ${stats.current} days`, body, css });
 }

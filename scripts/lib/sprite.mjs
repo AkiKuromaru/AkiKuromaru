@@ -42,6 +42,24 @@ export const CAT = [
 
 export const WCAT = CAT.map((r) => r.replace(/G/g, 'W'));
 
+// MINI-LILY — chibi version for the train windows (bigger head, sparkly eyes,
+// little hands on the sill, crown garland, zigzag braid w/ pink tip).
+// Render with palette: {V:'#cbb9ec', v:'#a68fd0', b:'#b9a3dd', S:'#ffe2d1', E:'#c86aa8'}
+export const MINI = [
+  '....W.W.W.....',
+  '...WPWPWPWPW..',
+  '..vvvvvvvvvv..',
+  '.VVVVVVVVVVVV.',
+  '.VVSSSSSSSSVV.',
+  '.VVSWESWESSVV.',
+  '.VVSEESEESSVV.',
+  '.vVPSSppSSPvV.',
+  '.vvSSSSSSSSvb.',
+  '..vSSSSSSSvb..',
+  '...KSKYKSK.b..',
+  '...KWKKKWK.P..',
+];
+
 // LILY — Kuromaru's avatar: the Wuthering Waves perfumer-medic (lavender hair,
 // flower crown, side braid w/ lilies + pink tips, frill collar, gold star).
 // Use with palette: {V:'#cbb9ec', v:'#a68fd0', b:'#b9a3dd', S:'#ffe2d1', E:'#c86aa8'}

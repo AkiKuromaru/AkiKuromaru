@@ -66,7 +66,7 @@ ${mono(806, lvY + 30, `${pct}%`, { size: 10, fill: C.orange, weight: 700, anchor
 ${inv.map((item, i) => `<g class="slot" style="animation-delay:${i === 0 ? 0 : -(period - i * CYCLE)}s">${mono((bubbleX + 806) / 2, invY + 22, item.label, { size: 13, weight: 700, anchor: 'middle' })}</g>`).join('')}`;
 
   const avatar = `
-<defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3d3"/><stop offset="1" stop-color="${C.lilac}"/></linearGradient></defs>
+<defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ecfc"/><stop offset="1" stop-color="${C.lilac}"/></linearGradient></defs>
 <rect x="26" y="46" width="164" height="190" rx="14" fill="url(#av)" stroke="${C.ink}" stroke-width="3"/>
 <g class="bob">${sprite(LILY, { x: 60, y: 54, scale: 4, palette: { V: '#cbb9ec', v: '#a68fd0', b: '#b9a3dd', S: '#ffe2d1', E: '#c86aa8' }, classes: { E: 'blink' } })}</g>
 ${pixelText('✦', { x: 166, y: 56, scale: 2, fill: C.yellow, cls: 'tw' })}
