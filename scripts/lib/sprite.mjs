@@ -3,6 +3,9 @@ import { C } from './ui.mjs';
 // Pixel art as character maps: one char per pixel, '.' is transparent.
 const BASE = { K: C.ink, E: C.ink, S: C.ink, W: '#ffffff', P: '#f7a8b8', p: '#d9677d', H: '#f4d58d', B: '#ff8fa3', Y: C.yellow, O: C.orange, G: '#b9a7b3', T: '#ff9a76', C: '#7ee0d6', L: '#06c755' };
 
+// BLZ_pixel palette for the Lily chibi sprites (dark cap / lavender / pink tips / flower / eyes / hands).
+export const BLZ = { O: '#4A2838', K: '#2B2230', V: '#C9B8E8', v: '#B8A8D8', P: '#F0A8C8', Y: '#E8D878', W: '#ffffff', E: '#B04878', S: '#F8E0D8', B: '#F0A0B8', M: '#3A2030', H: '#FFE8E0', h: '#E8C8BC' };
+
 export const COW = [
   '.....HH......HH.....',
   '....KHHKKKKKKHHK....',
@@ -42,51 +45,48 @@ export const CAT = [
 
 export const WCAT = CAT.map((r) => r.replace(/G/g, 'W'));
 
-// MINI-LILY — chibi version for the train windows (bigger head, sparkly eyes,
-// little hands on the sill, crown garland, zigzag braid w/ pink tip).
-// Render with palette: {V:'#cbb9ec', v:'#a68fd0', b:'#b9a3dd', S:'#ffe2d1', E:'#c86aa8'}
+// MINI — BLZ_pixel-style chibi (dark cap, lavender bangs/side-locks w/ pink tips,
+// yellow flower clip, big magenta eyes, blush) + white collar & gold-star bodice.
+// Render with palette: BLZ.
 export const MINI = [
-  '....W.W.W.....',
-  '...WPWPWPWPW..',
-  '..vvvvvvvvvv..',
-  '.VVVVVVVVVVVV.',
-  '.VVSSSSSSSSVV.',
-  '.VVSWESWESSVV.',
-  '.VVSEESEESSVV.',
-  '.vVPSSppSSPvV.',
-  '.vvSSSSSSSSvb.',
-  '..vSSSSSSSvb..',
-  '...KSKYKSK.b..',
-  '...KWKKKWK.P..',
+  '......OOOO......',
+  '.....OKKKKO.....',
+  '....OKKKKKKO....',
+  '...OKKKKKKKKO...',
+  '..OKYVVVVVVKO...',
+  '..OYWVSSSSSVO...',
+  '..OVYSWESWEVVO..',
+  '..OVvSEESEEvVO..',
+  '..OvBSSMMSSBvO..',
+  '...OPvSSSSvPO...',
+  '....OPvSSSvPO...',
+  '.....OvSSSSvO...',
+  '....OWKKKKWO....',
+  '....OKKYYKKO....',
+  '....OKKKKKKO....',
+  '.....OOOOOO.....',
 ];
 
-// LILY — Kuromaru's avatar: the Wuthering Waves perfumer-medic (lavender hair,
-// flower crown, side braid w/ lilies + pink tips, frill collar, gold star).
-// Use with palette: {V:'#cbb9ec', v:'#a68fd0', b:'#b9a3dd', S:'#ffe2d1', E:'#c86aa8'}
+// LILY — Kuromaru's avatar in BLZ_pixel style: dark plum cap, lavender bangs &
+// side-locks w/ pink tips, yellow flower clip, big magenta eyes w/ highlight,
+// blush, tiny mouth, clasped hands (shy pose). Render with palette: BLZ.
 export const LILY = [
-  '...WWW....WWW...WWW.....',
-  '..WWPPWW.WWPPWWWWPPWW...',
-  '...vvvvvvvvvvvvvvvvvv...',
-  '..VVVVWVVVVVVVVVVVVVVV..',
-  '..VVVVVVVVVVVVVVVVVVVVC.',
-  '.VVVVVVVVVVVVVVVVVVVVC.C',
-  'B.BVVVVVVVVVVVVVVVVVVVC.',
-  '.P.SSSSSSSSSSSSSSVVV...C',
-  '.VVSSEWSSSSSEWSS.VVV....',
-  '.VVSSEESSSSSEESS.VVV....',
-  '.vVPSSSSSSSSSSSSPVbb....',
-  '.vvSSSSSSppSSSS..Vbb....',
-  '..vVSSSSSSSSSSSSVv.bW...',
-  '...vVSSSSSSVv......Yb...',
-  '....KWWWWWWWWWWWWK......',
-  '...KWvWvWvWvWvWvWK.bb...',
-  '...KWKKKKKKYKKKKWK.b....',
-  '...KWKKKKKYYYKKWK..b....',
-  '...KWKKKKKKYKKKKWKWb....',
-  '...KWWKKKKKKKKKWWK.bb...',
-  '...KWWWKKKKKKKKWWWPP....',
-  '....WWWWWWWWWWWWWW......',
-  '.................PPP....',
+  '......OOOO......',
+  '.....OKKKKO.....',
+  '....OKKKKKKO....',
+  '...OKKKKKKKKO...',
+  '..OKYVVVVVVKO...',
+  '..OYWVSSSSSVO...',
+  '..OVYSWESWEVVO..',
+  '..OVvSEESEEvVO..',
+  '..OvBSSMMSSBvO..',
+  '...OPvSSSSvPO...',
+  '....OPvSSSvPO...',
+  '.....OvSSSSvO...',
+  '......OHHHHO....',
+  '......OHHhHO....',
+  '.......OHHO.....',
+  '........OO......',
 ];
 
 export const ICONS = {
