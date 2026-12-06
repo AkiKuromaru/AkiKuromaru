@@ -54,19 +54,24 @@ function flowerField(r) {
   let x = 8;
   while (x < W) {
     out += flower(x, 224, 1, far[Math.floor(r() * far.length)]);
-    x += 14 + Math.floor(r() * 20);
+    x += 9 + Math.floor(r() * 12);
   }
   x = 2;
   while (x < W) {
     out += flower(x, 234, 1, mid[Math.floor(r() * mid.length)]);
-    x += 18 + Math.floor(r() * 26);
+    x += 11 + Math.floor(r() * 14);
   }
   x = 4;
   while (x < W) {
-    if (!(x > 140 && x < 245)) {
-      out += flower(x, 248, 2, near[Math.floor(r() * near.length)], r() < 0.5 ? '#f4d58d' : '#ffffff');
+    if (!(x > 115 && x < 265)) {
+      out += flower(x, 244, 3, near[Math.floor(r() * near.length)], r() < 0.5 ? '#f4b942' : '#ffffff');
     }
-    x += 26 + Math.floor(r() * 34);
+    x += 13 + Math.floor(r() * 15);
+  }
+  x = 6;
+  while (x < W) {
+    if (!(x > 115 && x < 265)) out += flower(x, 262, 2, near[Math.floor(r() * near.length)], '#f4b942');
+    x += 15 + Math.floor(r() * 18);
   }
   return out;
 }
@@ -138,8 +143,9 @@ export function header({ profile, date }) {
   <rect x="0" y="${GROUND_Y}" width="${W}" height="${H - GROUND_Y}" fill="url(#garden)"/>
   ${grassTufts(r)}
   ${flowerField(r)}
-  <g class="sway" style="animation-duration:2.6s">${sprite(MINI, { x: 168, y: 202, scale: 3, palette: { V: '#b9a3dd', v: '#8e6bc8', b: '#9b7fc7', S: '#ffe2d1', E: '#c86aa8' }, classes: { E: 'blink' } })}</g>
-  ${butterfly(118, 184, 3, 0)}${butterfly(262, 158, 3, 0.5)}${butterfly(600, 196, 3, 1)}${butterfly(690, 170, 3, 1.4)}
+  ${flower(104, 240, 3, '#ffffff', '#f4b942')}${flower(232, 240, 3, '#ffffff', '#f4b942')}${flower(118, 252, 3, '#e8dcf5', '#f4b942')}
+  <g class="sway" style="animation-duration:2.6s">${sprite(MINI, { x: 136, y: 166, scale: 6, palette: { V: '#9b7fc7', v: '#7d5ba6', b: '#8a6cb5', S: '#ffe2d1', E: '#c86aa8' }, classes: { E: 'blink' } })}</g>
+  ${butterfly(96, 170, 7, 0)}${butterfly(248, 148, 7, 0.5)}${butterfly(580, 186, 7, 1)}${butterfly(672, 160, 7, 1.4)}${butterfly(420, 200, 7, 0.8)}
   ${pixelText('✦', { x: 90, y: 214, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
   ${pixelText('✦', { x: 320, y: 226, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
   ${pixelText('✦', { x: 560, y: 218, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
