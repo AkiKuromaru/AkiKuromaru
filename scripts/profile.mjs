@@ -59,6 +59,6 @@ export const profile = {
 
   footer: {
     title: 'thanks for riding by ~',
-    quote: '"pastel purple & passing tests."',
+    quote: '"I\'ll take you home. I promise."',
   },
 };

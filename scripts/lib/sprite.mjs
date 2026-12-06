@@ -42,6 +42,35 @@ export const CAT = [
 
 export const WCAT = CAT.map((r) => r.replace(/G/g, 'W'));
 
+// LILY — Kuromaru's avatar: the Wuthering Waves perfumer-medic (lavender hair,
+// flower crown, side braid w/ lilies + pink tips, frill collar, gold star).
+// Use with palette: {V:'#cbb9ec', v:'#a68fd0', b:'#b9a3dd', S:'#ffe2d1', E:'#c86aa8'}
+export const LILY = [
+  '...WWW....WWW...WWW.....',
+  '..WWPPWW.WWPPWWWWPPWW...',
+  '...vvvvvvvvvvvvvvvvvv...',
+  '..VVVVWVVVVVVVVVVVVVVV..',
+  '..VVVVVVVVVVVVVVVVVVVVC.',
+  '.VVVVVVVVVVVVVVVVVVVVC.C',
+  'B.BVVVVVVVVVVVVVVVVVVVC.',
+  '.P.SSSSSSSSSSSSSSVVV...C',
+  '.VVSSEWSSSSSEWSS.VVV....',
+  '.VVSSEESSSSSEESS.VVV....',
+  '.vVPSSSSSSSSSSSSPVbb....',
+  '.vvSSSSSSppSSSS..Vbb....',
+  '..vVSSSSSSSSSSSSVv.bW...',
+  '...vVSSSSSSVv......Yb...',
+  '....KWWWWWWWWWWWWK......',
+  '...KWvWvWvWvWvWvWK.bb...',
+  '...KWKKKKKKYKKKKWK.b....',
+  '...KWKKKKKYYYKKWK..b....',
+  '...KWKKKKKKYKKKKWKWb....',
+  '...KWWKKKKKKKKKWWK.bb...',
+  '...KWWWKKKKKKKKWWWPP....',
+  '....WWWWWWWWWWWWWW......',
+  '.................PPP....',
+];
+
 export const ICONS = {
   web: [
     'KKKKKKKKKKK',
