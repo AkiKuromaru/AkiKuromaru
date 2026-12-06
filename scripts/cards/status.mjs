@@ -68,7 +68,7 @@ ${inv.map((item, i) => `<g class="slot" style="animation-delay:${i === 0 ? 0 : -
   const avatar = `
 <defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ecfc"/><stop offset="1" stop-color="${C.lilac}"/></linearGradient></defs>
 <rect x="26" y="46" width="164" height="190" rx="14" fill="url(#av)" stroke="${C.ink}" stroke-width="3"/>
-<g class="bob">${sprite(LILY, { x: 68, y: 62, scale: 5, palette: BLZ, classes: { E: 'blink' } })}</g>
+<g class="bob">${sprite(LILY, { x: 52, y: 50, scale: 4, palette: BLZ, classes: { E: 'blink' } })}</g>
 ${pixelText('✦', { x: 166, y: 56, scale: 2, fill: C.yellow, cls: 'tw' })}
 ${pixelText(st.name, { x: 108, y: 158, scale: 3, fill: C.ink, anchor: 'middle' })}
 <line x1="44" y1="190" x2="172" y2="190" stroke="${C.ink}" stroke-width="2" stroke-dasharray="4 4" opacity=".35"/>
