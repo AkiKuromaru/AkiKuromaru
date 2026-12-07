@@ -17,7 +17,7 @@ export const profile = {
     home: 'BANGKOK',
     rows: [
       ['CLASS', 'systems builder ✦ Thai UX'],
-      ['BASE', 'Bangkok, Thailand · APF'],
+      ['BASE', 'Bangkok, Thailand'],
       ['FOCUS', 'SAP · LINE bots · web apps'],
     ],
     // LV = shipped production builds. XP = contributions this calendar year toward the goal.
@@ -38,7 +38,7 @@ export const profile = {
     href: 'https://github.com/AkiKuromaru?tab=repositories',
     items: [
       { screen: 'AMT', year: '2026', badge: 'LIVE', name: 'Ample Sales Bot', desc: ['line sales q&a bot,', 'rights wall + audit'], where: 'Line_AI_Chat', chips: ['Python', 'LINE', 'LIFF'] },
-      { screen: 'BORR', year: '2026', badge: 'SHIPPED', name: 'Borrow-SA', desc: ['equipment borrow+return,', 'HR-synced fail-closed'], where: 'Borrow_EQ_APF', chips: ['Angular', 'Express', 'PG'] },
+      { screen: 'BORR', year: '2026', badge: 'SHIPPED', name: 'Borrow-SA', desc: ['equipment borrow+return,', 'HR-synced fail-closed'], where: 'Borrow_EQ', chips: ['Angular', 'Express', 'PG'] },
       { screen: 'STCK', year: '2026', badge: 'SHIPPED', name: 'Stock-EQ', desc: ['equipment registry,', 'audit log + watchdog'], where: 'Stock-EQ', chips: ['Node', 'PostgreSQL', 'S3'] },
       { screen: 'PRI', year: '2026', badge: 'FRESH', name: 'Pri AI', desc: ['thai character chat,', 'purple pastel rebrand'], where: 'Pri-Chat', chips: ['Next.js', 'Prisma', 'Qwen'] },
     ],
