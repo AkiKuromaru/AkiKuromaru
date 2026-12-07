@@ -1,6 +1,6 @@
 import { C, svgDoc, frame, tab, mono } from '../lib/ui.mjs';
 import { pixelText, measure } from '../lib/font.mjs';
-import { sprite, LILY, CAT, ICONS, BLZ } from '../lib/sprite.mjs';
+import { sprite, LILY, BLZ, ICONS } from '../lib/sprite.mjs';
 
 const W = 840;
 const H = 262;

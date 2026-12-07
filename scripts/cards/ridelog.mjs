@@ -1,6 +1,6 @@
 import { C, svgDoc, frame, tab, mono } from '../lib/ui.mjs';
 import { pixelText } from '../lib/font.mjs';
-import { sprite, MINI, BLZ } from '../lib/sprite.mjs';
+import { sprite, PCAT, PCAT_PAL } from '../lib/sprite.mjs';
 
 const W = 840;
 const H = 276;
@@ -49,7 +49,7 @@ export function rideLog({ profile, days, stats, today }) {
   const sleepers = Array.from({ length: 49 }, (_, i) => `<rect x="${30 + i * 16}" y="${trackY - 2}" width="4" height="9" fill="#c9bed6"/>`).join('');
   const posts = [160, 320, 470].map((x) => `<rect x="${x}" y="${trackY - 22}" width="3" height="20" fill="${C.ink}"/><rect x="${x - 8}" y="${trackY - 30}" width="19" height="10" rx="2" fill="${C.teal}" stroke="${C.ink}" stroke-width="1.5"/>`).join('');
   const train = `<g class="ride"><g class="bob" style="animation-duration:.5s">
-    ${sprite(MINI, { x: 9, y: trackY - 8, scale: 1, palette: BLZ, classes: { E: 'blink' } })}
+    ${sprite(PCAT, { x: 9, y: trackY - 26, scale: 2, palette: PCAT_PAL, classes: { E: 'blink' } })}
   </g></g>`;
 
   const days3 = [[1, 'mon'], [3, 'wed'], [5, 'fri']].map(([r, l]) => mono(52, y0 + r * step + 9, l, { size: 9, fill: C.muted })).join('');

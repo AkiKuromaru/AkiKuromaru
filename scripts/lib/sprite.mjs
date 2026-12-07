@@ -45,6 +45,28 @@ export const CAT = [
 
 export const WCAT = CAT.map((r) => r.replace(/G/g, 'W'));
 
+// PCAT — pastel purple cat (Pii's pick! Kuromaru's companion): CAT shape + lavender body,
+// white eye-sparkle (W) added to the top row of each eye, pink inner ears, blush.
+// Render with palette: PCAT_PAL.
+export const PCAT = [
+  '..KK...........KK...',
+  '.KGGK..........KGGK.',
+  '.KGPGK........KGPGK.',
+  '..KGGGKKKKKKKKGGGK..',
+  '.KGGGGGGGGGGGGGGGGK.',
+  'KGGGGGGGGGGGGGGGGGGK',
+  'KGGGGWEGGGGGGWEGGGGK',
+  '.KGGGEEGGGGGGEEGGGK.',
+  'KGGGGGGGGPPGGGGGGGGK',
+  '.KGGGGGGGPPGGGGGGGK.',
+  '.KGGBGGGGGGGGGBGGGK.',
+  '..KGGGGGGGGGGGGGGK..',
+  '...KGGGGGGGGGGGGK...',
+  '....KGGGGGGGGGGK....',
+  '.....KKKKKKKKKK.....',
+];
+export const PCAT_PAL = { G: '#C9B8E8', K: '#4A2838', P: '#F0A8C8', E: '#B04878', W: '#ffffff', B: '#F0A0B8' };
+
 // MINI — cute chibi (v17 head) + lavender collar & gold-star bodice for the garden.
 export const MINI = [
   '........OOOOOO..........',
