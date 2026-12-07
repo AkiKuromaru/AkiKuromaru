@@ -113,6 +113,32 @@ export const LILY = [
   '.................PPP....',
 ];
 
+// LILY_FLIP — horizontal mirror of LILY v1. The BLOOM LOG rider uses THIS so the side
+// braid trails behind the direction of travel (unflipped, she reads as running backwards).
+export const LILY_FLIP = LILY.map((r) => r.split('').reverse().join(''));
+
+// LILY_SIT — sitting pose for the header flower-picking scene: LILY v1 head/torso
+// (rows 0-17) + skirt pooled on the ground, braid coiling down the right side (rows 18-21). 22 rows.
+export const LILY_SIT = [
+  ...LILY.slice(0, 18),
+  '..KWWKKKKKKKKKKKWWKbb...',
+  '..KWWWKKKKKKKKKKKWWWbb..',
+  '..KWWWWWWWWWWWWWWWWWWbb.',
+  '...WWWWWWWWWWWWWWWWPPP..',
+];
+LILY_SIT.forEach((r, i) => { if (r.length !== 24) throw new Error(`LILY_SIT row ${i} is ${r.length} wide, expected 24`); });
+
+// PICK_ARM — diagonal reaching arm (sleeve K -> hand S), 8x5. Rendered as its own <g>
+// inside the body's sway group so CSS can animate the picking motion; place at the
+// shoulder (sprite col 17, row 16) — the hand ends at the flower to the lower-right.
+export const PICK_ARM = [
+  'KK......',
+  '.KS.....',
+  '..KS....',
+  '...KS...',
+  '....SS..',
+];
+
 export const ICONS = {
   web: [
     'KKKKKKKKKKK',

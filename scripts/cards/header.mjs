@@ -1,6 +1,6 @@
 import { C, svgDoc, rng } from '../lib/ui.mjs';
 import { pixelText, measure } from '../lib/font.mjs';
-import { sprite, LILY, BLZ } from '../lib/sprite.mjs';
+import { sprite, LILY_SIT, PICK_ARM, BLZ } from '../lib/sprite.mjs';
 
 const W = 840;
 const H = 300;
@@ -121,6 +121,8 @@ export function header({ profile, date }) {
   @keyframes flutter{50%{transform:translateY(-4px)}}
   .sway{animation:sway 3s steps(2) infinite}
   @keyframes sway{50%{transform:translateY(-2px)}}
+  .pick{animation:pick 2.2s steps(2) infinite}
+  @keyframes pick{50%{transform:translate(4px,4px)}}
   .drop{animation:rain 1.2s linear infinite}
   @keyframes rain{to{transform:translate(-40px,320px)}}
   .cursor{animation:cur 1s steps(1) infinite}
@@ -144,7 +146,8 @@ export function header({ profile, date }) {
   ${grassTufts(r)}
   ${flowerField(r)}
   ${flower(104, 240, 3, '#ffffff', '#f4b942')}${flower(232, 240, 3, '#ffffff', '#f4b942')}${flower(118, 252, 3, '#e8dcf5', '#f4b942')}
-  <g class="sway" style="animation-duration:2.6s">${sprite(LILY, { x: 148, y: 158, scale: 4, palette: { V: '#cbb9ec', v: '#a68fd0', b: '#b9a3dd', S: '#ffe2d1', E: '#c86aa8' }, classes: { E: 'blink' } })}</g>
+  ${pixelText('✦', { x: 250, y: 232, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
+  <g class="sway" style="animation-duration:2.6s">${sprite(LILY_SIT, { x: 148, y: 168, scale: 4, palette: { V: '#cbb9ec', v: '#a68fd0', b: '#b9a3dd', S: '#ffe2d1', E: '#c86aa8' }, classes: { E: 'blink' } })}<g class="pick">${sprite(PICK_ARM, { x: 216, y: 232, scale: 4, palette: { S: '#ffe2d1' } })}</g></g>
   ${butterfly(96, 170, 7, 0)}${butterfly(248, 148, 7, 0.5)}${butterfly(580, 186, 7, 1)}${butterfly(672, 160, 7, 1.4)}${butterfly(420, 200, 7, 0.8)}
   ${pixelText('✦', { x: 90, y: 214, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
   ${pixelText('✦', { x: 320, y: 226, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
