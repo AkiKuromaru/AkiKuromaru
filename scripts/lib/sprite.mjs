@@ -4,7 +4,7 @@ import { C } from './ui.mjs';
 const BASE = { K: C.ink, E: C.ink, S: C.ink, W: '#ffffff', P: '#f7a8b8', p: '#d9677d', H: '#f4d58d', B: '#ff8fa3', Y: C.yellow, O: C.orange, G: '#b9a7b3', T: '#ff9a76', C: '#7ee0d6', L: '#06c755' };
 
 // BLZ_pixel palette for the Lily chibi sprites (dark cap / lavender / pink tips / flower / eyes / hands).
-export const BLZ = { O: '#4A2838', K: '#2B2230', V: '#C9B8E8', v: '#B8A8D8', P: '#F0A8C8', Y: '#E8D878', W: '#ffffff', E: '#B04878', e: '#D4709A', S: '#F8E0D8', B: '#F0A0B8', M: '#3A2030', H: '#FFE8E0', h: '#E8C8BC', p: '#d9677d', N: '#E8C0A8', L: '#9575CD' };
+export const BLZ = { O: '#2e2233', K: '#2e2233', V: '#c9b8e8', v: '#e6dcf5', S: '#f7d9c4', s: '#e8b89a', E: '#7a2233', e: '#D4709A', W: '#ffffff', B: '#f4a6c0', Y: '#f3e08a', y: '#d4b85a', M: '#2e2233', H: '#FFE8E0', h: '#E8C8BC', p: '#d9677d', N: '#E8C0A8', L: '#9575CD' };
 
 export const COW = [
   '.....HH......HH.....',
@@ -73,34 +73,42 @@ export const MINI = [
   '.......OOOOOOOO........',
 ];
 
-// LILY — Kuromaru's avatar: cute chibi (v17, 9/10!) — dark cap w/ lavender fringe,
-// yellow side flowers, GRADIENT eyes (light pink→dark magenta) w/ white highlights,
-// nose, smile, blush, neck, lavender collar, body w/ gold star.
-// 24×23 grid. Render with palette: BLZ.
+// LILY — Kuromaru's avatar: BLZ_pixel-style chibi (v19, 32×32) — dark cap, lavender bangs,
+// pointed side-locks, yellow 4-petal flower, round face, maroon eyes w/ highlights,
+// blush, WIDE TOOTHY GRIN, neck. Render with palette: BLZ.
 export const LILY = [
-  '........OOOOOO..........',
-  '.......OKKKKKKKO.......',
-  '......OKKKKKKKKKO......',
-  '.....OKKKVVVVKKKKO.....',
-  '....OKKVVSSSSVVKKO.....',
-  '....OKVSSSSSSSSVKO.....',
-  '...OKVSSSSSSSSSSVKO....',
-  '...OKYVSWEEWEEWSVYKO...',
-  '...OKVVSweeSweeSSVVKO..',
-  '...OKvVSSEEESEEESSvKO..',
-  '...OKvVBSSSNSSSBvVKO...',
-  '....OKvSSSMMSSSvKO.....',
-  '....OKvSSSSSSSSvKO.....',
-  '.....OKvSSSSSSvKO......',
-  '......OKvSSSSvKO.......',
-  '.......OKNNNNKO........',
-  '......OKLLLLLLKO.......',
-  '.....OKKKLLLLKKKO......',
-  '....OKKKKLLYYLLKKKO....',
-  '....OKKKKKYYKKKKKO.....',
-  '.....OKKKKKKKKKKO......',
-  '......OKKKKKKKKO.......',
-  '.......OOOOOOOO........',
+  '................................',
+  '................................',
+  '..........OOOOOOOOOO............',
+  '........OOKKKKKKKKKKKOO.........',
+  '.......OKKKKKKKKKKKKKKOO........',
+  '......OKKKKKKKKKKKKKKKKOO.......',
+  '.....OKKKKKKKKKKKKKKKKKKOO......',
+  '....OKKKKKKKKKKKKKKKKKKKKOO.....',
+  '...OKKYyYOKKKKKKKKKKKKKKKOO.....',
+  '..OKKYWYWKOKKKKKKKKKKKKKKOO.....',
+  '..OKKYyYWKOKKKKKKKKKKKKKKOO.....',
+  '..OKKVKKKKKKKKKKKKKKKKVKKO......',
+  '..OKVVVVKKKKKKKKKKKKVVVVKO......',
+  '..OKVVVVVVVVVVVVVVVVVVVVKO......',
+  '..OKvVVVVVVVVVVVVVVVVVVvKO......',
+  '..OKVSSSSSSSSSSSSSSSSSSVKO......',
+  '..OKVSSSSSSSSSSSSSSSSSSVKO......',
+  '..OKVSSWWEEEWWWWWWEEEWWSSVKO....',
+  '..OKVSSWEEEEEEEEEEEEEEWSSVKO....',
+  '..OKVSSSEEEEEEEEEEEEEEESSVKO....',
+  '..OKVSBSSSSSSSSSSSSSSSBSSVKO....',
+  '..OKVSSSSSSWWWWWWWWWWSSSSVKO....',
+  '..OKVSSSSSMWWMMWWMMWWSSSSVKO....',
+  '..OKVSSSSSSSMMMMMMMMSSSSSVKO....',
+  '..OKvSSSSSSSSSSSSSSSSSSvKO......',
+  '...OKvSSSSSSSSSSSSSSSSvKO.......',
+  '....OKvSSSSSSSSSSSSSSvKO........',
+  '.....OKvvSSSSSSSSSSvvKO.........',
+  '......OKvvSSSSSSSSvvKO..........',
+  '.......OKvvSSSSSSvvKO...........',
+  '........OKvvvvvvvvKO............',
+  '.........OOOOOOOOOO.............',
 ];
 
 export const ICONS = {
