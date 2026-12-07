@@ -144,7 +144,7 @@ export function header({ profile, date }) {
   ${grassTufts(r)}
   ${flowerField(r)}
   ${flower(104, 240, 3, '#ffffff', '#f4b942')}${flower(232, 240, 3, '#ffffff', '#f4b942')}${flower(118, 252, 3, '#e8dcf5', '#f4b942')}
-  <g class="sway" style="animation-duration:2.6s">${sprite(MINI, { x: 120, y: 150, scale: 4, palette: BLZ, classes: { E: 'blink' } })}</g>
+  <g class="sway" style="animation-duration:2.6s">${sprite(MINI, { x: 116, y: 140, scale: 4, palette: BLZ, classes: { E: 'blink' } })}</g>
   ${butterfly(96, 170, 7, 0)}${butterfly(248, 148, 7, 0.5)}${butterfly(580, 186, 7, 1)}${butterfly(672, 160, 7, 1.4)}${butterfly(420, 200, 7, 0.8)}
   ${pixelText('✦', { x: 90, y: 214, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
   ${pixelText('✦', { x: 320, y: 226, scale: 2, fill: '#7ee0d6', cls: 'tw' })}
