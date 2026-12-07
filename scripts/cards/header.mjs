@@ -160,7 +160,7 @@ ${title}
 <rect x="${46 + tagW + 8}" y="132" width="10" height="23" fill="${C.orange}" stroke="${C.ink}" stroke-width="2" class="cursor"><animate attributeName="x" dur="7s" repeatCount="indefinite" calcMode="discrete" keyTimes="${typeTimes(profile.tagline.length)}" values="${cursorValues(profile.tagline, tagScale)}"/></rect>
 ${pixelText(label, { x: W - 40, y: 26, scale: 2, fill: C.paper, shadow: C.ink, shadowOffset: 1, anchor: 'end' })}`;
 
-  return svgDoc({ w: W, h: H, title: `${profile.title} — a pixel girl stands in a lavender flower garden at dusk while butterflies flutter`, body, defs, css });
+  return svgDoc({ w: W, h: H, title: `${profile.title} — a pixel girl sits in a lavender flower garden at dusk picking flowers while butterflies flutter`, body, defs, css });
 }
 
 // Typewriter: reveal one glyph at a time, hold, then a short blank pause before the loop.

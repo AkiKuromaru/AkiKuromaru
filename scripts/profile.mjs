@@ -34,7 +34,7 @@ export const profile = {
   },
 
   quests: {
-    more: '+ more in the shipyard',
+    more: '+ more in the garden',
     href: 'https://github.com/AkiKuromaru?tab=repositories',
     items: [
       { screen: 'AMT', year: '2026', badge: 'LIVE', name: 'Ample Sales Bot', desc: ['line sales q&a bot,', 'rights wall + audit'], where: 'Line_AI_Chat', chips: ['Python', 'LINE', 'LIFF'] },
@@ -54,11 +54,11 @@ export const profile = {
     { value: '160', sub: 'e2e tests green', icon: 'trophy' },
     { value: '719', sub: 'amt suite tests', icon: 'heart' },
     { value: '5', sub: 'shipped builds', icon: 'star' },
-    { value: '17', sub: 'repos in shipyard', icon: 'play' },
+    { value: '17', sub: 'repos planted', icon: 'play' },
   ],
 
   footer: {
-    title: 'thanks for stopping by ~',
+    title: 'the garden remembers you ~',
     quote: '"I\'ll take you home. I promise."',
   },
 };
