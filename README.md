@@ -11,7 +11,7 @@
 
 <img src="https://raw.githubusercontent.com/AkiKuromaru/AkiKuromaru/output/status.svg" alt="Status — systems builder and Thai UX · Bangkok, Thailand · SAP, LINE bots, web apps · inventory: TypeScript, Angular, PostgreSQL, Python, Next.js, LINE LIFF" width="100%">
 
-<a href="https://github.com/AkiKuromaru?tab=repositories"><img src="https://raw.githubusercontent.com/AkiKuromaru/AkiKuromaru/output/quests.svg" alt="Quest log — Ample Sales Bot, Borrow-SA, Stock-EQ, Khui AI Replica" width="100%"></a>
+<a href="https://github.com/AkiKuromaru?tab=repositories"><img src="https://raw.githubusercontent.com/AkiKuromaru/AkiKuromaru/output/quests.svg" alt="Quest log — Ample Sales Bot, Borrow-SA, Stock-EQ, Pri AI" width="100%"></a>
 
 <img src="https://raw.githubusercontent.com/AkiKuromaru/AkiKuromaru/output/side-quests.svg" alt="Side quests — pastel purple rebrand, SAP decks, repair KB" width="49%"> <img src="https://raw.githubusercontent.com/AkiKuromaru/AkiKuromaru/output/save-file.svg" alt="Save file — 160 e2e tests, 719 amt suite tests, 5 shipped builds, 17 repos" width="49%">
 
