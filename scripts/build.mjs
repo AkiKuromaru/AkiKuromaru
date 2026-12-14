@@ -22,10 +22,10 @@ let days;
 let repos;
 try {
   [days, repos] = await Promise.all([contributions(profile.user), publicRepos(profile.user)]);
-  if (!days.some((d) => d.count)) {
-    console.warn('contribution calendar is empty, counting commits in owned repos instead');
-    days = await commitCalendar(profile.user, days);
-  }
+  // The public calendar HTML hides private-repo commits (logged-out view). The
+  // API path with a token sees every owned repo, so ALWAYS recount from repo
+  // commits — the bloom log should reflect everything, not just public work.
+  days = await commitCalendar(profile.user, days);
 } catch (err) {
   if (process.env.CI) throw err;
   console.warn(`offline? using placeholder numbers (${err.message})`);

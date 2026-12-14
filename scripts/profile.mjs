@@ -52,9 +52,9 @@ export const profile = {
 
   saveFile: [
     { value: '160', sub: 'e2e tests green', icon: 'trophy' },
-    { value: '719', sub: 'amt suite tests', icon: 'heart' },
+    { value: '733', sub: 'amt suite tests', icon: 'heart' },
     { value: '5', sub: 'shipped builds', icon: 'star' },
-    { value: '17', sub: 'repos planted', icon: 'play' },
+    { value: '19', sub: 'repos planted', icon: 'play' },
   ],
 
   footer: {

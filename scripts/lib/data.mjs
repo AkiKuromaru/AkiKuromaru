@@ -33,7 +33,9 @@ export async function contributions(user) {
  */
 export async function commitCalendar(user, days) {
   const since = `${days[0].date}T00:00:00Z`;
-  const repos = await (await get(`https://api.github.com/users/${user}/repos?per_page=100&type=owner`, 'application/vnd.github+json')).json();
+  // /user/repos (authenticated) returns every repo the token can see — private
+  // included. /users/{user}/repos returned only the single public repo here.
+  const repos = await (await get(`https://api.github.com/user/repos?per_page=100`, 'application/vnd.github+json')).json();
   const counts = new Map();
   for (const repo of repos.filter((r) => !r.fork && r.pushed_at >= since)) {
     for (let page = 1; page <= 5; page++) {
