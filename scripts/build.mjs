@@ -25,7 +25,13 @@ try {
   // The public calendar HTML hides private-repo commits (logged-out view). The
   // API path with a token sees every owned repo, so ALWAYS recount from repo
   // commits — the bloom log should reflect everything, not just public work.
-  days = await commitCalendar(profile.user, days);
+  // If the token can't see the repos (e.g. a repo-scoped installation token),
+  // keep the public calendar numbers instead of failing the build.
+  try {
+    days = await commitCalendar(profile.user, days);
+  } catch {
+    /* keep public-calendar numbers */
+  }
 } catch (err) {
   if (process.env.CI) throw err;
   console.warn(`offline? using placeholder numbers (${err.message})`);

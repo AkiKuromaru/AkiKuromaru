@@ -25,7 +25,10 @@ jobs:
           node-version: 24
       - run: node scripts/build.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PROFILE_TOKEN = a PAT with repo access (sees private repos → full
+          # bloom log). Falls back to the repo-scoped installation token, which
+          # degrades to the public calendar numbers.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
       - name: Publish cards to the output branch
         run: |
           cd dist
