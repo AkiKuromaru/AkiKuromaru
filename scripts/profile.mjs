@@ -18,10 +18,10 @@ export const profile = {
     rows: [
       ['CLASS', 'systems builder ✦ Thai UX'],
       ['BASE', 'Bangkok, Thailand'],
-      ['FOCUS', 'SAP · LINE bots · web apps'],
+      ['FOCUS', 'SAP · LINE bots · voice AI'],
     ],
     // LV = shipped production builds. XP = contributions this calendar year toward the goal.
-    level: 5,
+    level: 6,
     xpGoal: 1000,
     inventory: [
       { id: 'ts', label: 'typescript', bg: '#3178c6', fg: '#ffffff', text: 'TS' },
@@ -37,10 +37,10 @@ export const profile = {
     more: '+ more in the garden',
     href: 'https://github.com/AkiKuromaru?tab=repositories',
     items: [
-      { screen: 'AMT', year: '2026', badge: 'LIVE', name: 'Ample Sales Bot', desc: ['line sales q&a bot,', 'rights wall + audit'], where: 'Line_AI_Chat', chips: ['Python', 'LINE', 'LIFF'] },
-      { screen: 'BORR', year: '2026', badge: 'SHIPPED', name: 'Borrow-SA', desc: ['equipment borrow+return,', 'HR-synced fail-closed'], where: 'Borrow_EQ', chips: ['Angular', 'Express', 'PG'] },
+      { screen: 'AMT', year: '2026', badge: 'LIVE', name: 'Ample Sales Bot', desc: ['line sales q&a bot,', 'voice talk-view + goal cards'], where: 'Line_AI_Chat', chips: ['Python', 'LINE', 'LIFF'] },
+      { screen: 'BORR', year: '2026', badge: 'SHIPPED', name: 'Borrow-SA', desc: ['equipment borrow+return,', 'WEB office staff login'], where: 'Borrow_EQ', chips: ['Angular', 'Express', 'PG'] },
+      { screen: 'CMPL', year: '2026', badge: 'SHIPPED', name: 'Complaint', desc: ['complaints audit trail,', 'rbac + watchdog alerts'], where: 'Complaint', chips: ['Node', 'PostgreSQL', 'S3'] },
       { screen: 'STCK', year: '2026', badge: 'SHIPPED', name: 'Stock-EQ', desc: ['equipment registry,', 'audit log + watchdog'], where: 'Stock-EQ', chips: ['Node', 'PostgreSQL', 'S3'] },
-      { screen: 'PRI', year: '2026', badge: 'FRESH', name: 'Pri AI', desc: ['thai character chat,', 'avatar gen + legal text'], where: 'Pri-Chat', chips: ['Next.js', 'Prisma', 'Qwen'] },
     ],
   },
 
@@ -52,8 +52,8 @@ export const profile = {
 
   saveFile: [
     { value: '160', sub: 'e2e tests green', icon: 'trophy' },
-    { value: '733', sub: 'amt suite tests', icon: 'heart' },
-    { value: '5', sub: 'shipped builds', icon: 'star' },
+    { value: '813', sub: 'amt suite tests', icon: 'heart' },
+    { value: '6', sub: 'shipped builds', icon: 'star' },
     { value: '19', sub: 'repos planted', icon: 'play' },
   ],
 
