@@ -46,7 +46,7 @@ export const profile = {
 
   sideQuests: [
     { icon: 'cat', title: 'PASTEL PURPLE', sub: 'rebranding everything lilac' },
-    { icon: 'tv', title: 'SAP DECKS', sub: 'weekly reports & slides' },
+    { icon: 'tv', title: 'SAP DECKS', sub: 'slides · system blueprints' },
     { icon: 'pin', title: 'REPAIR KB', sub: 'ice cream machine fixes' },
   ],
 
@@ -54,7 +54,7 @@ export const profile = {
     { value: '160', sub: 'e2e tests green', icon: 'trophy' },
     { value: '813', sub: 'amt suite tests', icon: 'heart' },
     { value: '6', sub: 'shipped builds', icon: 'star' },
-    { value: '19', sub: 'repos planted', icon: 'play' },
+    { live: 'repos', value: '21', sub: 'repos planted', icon: 'play' },
   ],
 
   footer: {

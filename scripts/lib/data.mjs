@@ -60,6 +60,13 @@ const bangkokDate = (iso) => new Date(new Date(iso).getTime() + 7 * 3600e3).toIS
 
 export async function publicRepos(user) {
   const json = await (await get(`https://api.github.com/users/${user}`, 'application/vnd.github+json')).json();
+  // With a token, count ALL repos (private included) so "repos planted" stays live.
+  if (process.env.GITHUB_TOKEN) {
+    try {
+      const all = await (await get('https://api.github.com/user/repos?per_page=100', 'application/vnd.github+json')).json();
+      if (Array.isArray(all)) return all.length;
+    } catch { /* fall through to public count */ }
+  }
   return json.public_repos;
 }
 
