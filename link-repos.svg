@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="64" viewBox="0 0 214 64" role="img" aria-label="REPOS — @AkiKuromaru" shape-rendering="crispEdges">
+<title>REPOS — @AkiKuromaru</title>
+<style>
+  .blink{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+  @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+  .bob{animation:bob 1.6s steps(2) infinite}
+  @keyframes bob{50%{transform:translateY(-3px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+
+<rect x="7" y="7" width="204" height="54" rx="12" fill="#2b1d2e"/>
+<rect x="3" y="3" width="204" height="54" rx="12" fill="#fbf8fe" stroke="#2b1d2e" stroke-width="3" shape-rendering="geometricPrecision"/>
+<rect x="11" y="10" width="42" height="40" rx="8" fill="#f7f2fc" stroke="#2b1d2e" stroke-width="2"/>
+<g class="bob" style="animation-duration:2.4s"><path d="M18.5 15h3v3h-3zM42.5 15h3v3h-3zM18.5 18h6v3h-6zM39.5 18h6v3h-6zM18.5 21h27v3h-27zM15.5 24h33v3h-33zM15.5 27h6v3h-6zM24.5 27h15v3h-15zM42.5 27h6v3h-6zM15.5 30h33v3h-33zM15.5 33h15v3h-15zM33.5 33h15v3h-15zM18.5 36h27v3h-27zM21.5 39h6v3h-6zM36.5 39h6v3h-6zM21.5 42h3v3h-3zM39.5 42h3v3h-3z" fill="#2b1d2e"/><path d="M21.5 27h3v3h-3zM39.5 27h3v3h-3zM30.5 33h3v3h-3z" fill="#ffffff"/></g>
+<path d="M64 16h8v2h-8zM64 18h2v2h-2zM72 18h2v2h-2zM64 20h2v2h-2zM72 20h2v2h-2zM64 22h8v2h-8zM64 24h2v2h-2zM68 24h2v2h-2zM64 26h2v2h-2zM70 26h2v2h-2zM64 28h2v2h-2zM72 28h2v2h-2zM76 16h10v2h-10zM76 18h2v2h-2zM76 20h2v2h-2zM76 22h8v2h-8zM76 24h2v2h-2zM76 26h2v2h-2zM76 28h10v2h-10zM88 16h8v2h-8zM88 18h2v2h-2zM96 18h2v2h-2zM88 20h2v2h-2zM96 20h2v2h-2zM88 22h8v2h-8zM88 24h2v2h-2zM88 26h2v2h-2zM88 28h2v2h-2zM102 16h6v2h-6zM100 18h2v2h-2zM108 18h2v2h-2zM100 20h2v2h-2zM108 20h2v2h-2zM100 22h2v2h-2zM108 22h2v2h-2zM100 24h2v2h-2zM108 24h2v2h-2zM100 26h2v2h-2zM108 26h2v2h-2zM102 28h6v2h-6zM114 16h8v2h-8zM112 18h2v2h-2zM112 20h2v2h-2zM114 22h6v2h-6zM120 24h2v2h-2zM120 26h2v2h-2zM112 28h8v2h-8z" fill="#e4d9f5"/><path d="M63 15h8v2h-8zM63 17h2v2h-2zM71 17h2v2h-2zM63 19h2v2h-2zM71 19h2v2h-2zM63 21h8v2h-8zM63 23h2v2h-2zM67 23h2v2h-2zM63 25h2v2h-2zM69 25h2v2h-2zM63 27h2v2h-2zM71 27h2v2h-2zM75 15h10v2h-10zM75 17h2v2h-2zM75 19h2v2h-2zM75 21h8v2h-8zM75 23h2v2h-2zM75 25h2v2h-2zM75 27h10v2h-10zM87 15h8v2h-8zM87 17h2v2h-2zM95 17h2v2h-2zM87 19h2v2h-2zM95 19h2v2h-2zM87 21h8v2h-8zM87 23h2v2h-2zM87 25h2v2h-2zM87 27h2v2h-2zM101 15h6v2h-6zM99 17h2v2h-2zM107 17h2v2h-2zM99 19h2v2h-2zM107 19h2v2h-2zM99 21h2v2h-2zM107 21h2v2h-2zM99 23h2v2h-2zM107 23h2v2h-2zM99 25h2v2h-2zM107 25h2v2h-2zM101 27h6v2h-6zM113 15h8v2h-8zM111 17h2v2h-2zM111 19h2v2h-2zM113 21h6v2h-6zM119 23h2v2h-2zM119 25h2v2h-2zM111 27h8v2h-8z" fill="#8e6bc8"/>
+<text x="63" y="44" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#2b1d2e" text-anchor="start">@AkiKuromaru</text>
+</svg>
